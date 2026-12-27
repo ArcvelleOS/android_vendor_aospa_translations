@@ -14,9 +14,9 @@
 
 # Translation Overlays
 PRODUCT_PACKAGES += \
-    AOSPADeviceSettingsTranslation \
-    AOSPAFrameworksTranslation \
-    AOSPASettingsTranslation \
+    ArcvelleDeviceSettingsTranslation \
+    ArcvelleFrameworksTranslation \
+    ArcvelleSettingsTranslation \
     ParanoidDozeTranslation \
     ParanoidGlyphTranslation \
     ParanoidHubTranslation \
